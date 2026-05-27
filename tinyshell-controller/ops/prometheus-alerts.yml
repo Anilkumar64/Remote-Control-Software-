@@ -1,0 +1,18 @@
+groups:
+  - name: tinyshell
+    rules:
+      - alert: TshAuthFailureSpike
+        expr: increase(auth_failures_total[5m]) > 10
+        annotations:
+          summary: "Brute force attempt on TinyShell agent {{ $labels.ip }}"
+
+      - alert: TshAgentDown
+        expr: up{job="tinyshell_agents"} == 0
+        for: 2m
+        annotations:
+          summary: "TinyShell agent unreachable"
+
+      - alert: TshCommandErrorRate
+        expr: rate(tsh_commands_total{status="error"}[5m]) / rate(tsh_commands_total[5m]) > 0.1
+        annotations:
+          summary: "TinyShell error rate >10%"

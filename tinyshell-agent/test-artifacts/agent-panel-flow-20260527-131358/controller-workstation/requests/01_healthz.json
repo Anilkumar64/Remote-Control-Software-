@@ -1,0 +1,10 @@
+{
+  "body": {
+    "status": "ok"
+  },
+  "captured_at": "2026-05-27T07:44:23Z",
+  "method": "GET",
+  "path": "/healthz",
+  "raw": "{\"status\":\"ok\"}",
+  "status": 200
+}

@@ -1,0 +1,14 @@
+{
+  "body": {
+    "duration_ms": 20,
+    "exit_code": 0,
+    "ok": true,
+    "output": "Linux anil 6.8.0-117-generic #117~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu May  7 22:17:46 UTC  x86_64 x86_64 x86_64 GNU/Linux\n",
+    "worker": "agent-panel-flow-agent"
+  },
+  "captured_at": "2026-05-27T07:45:25Z",
+  "method": "POST",
+  "path": "/exec",
+  "raw": "{\"ok\":true,\"worker\":\"agent-panel-flow-agent\",\"duration_ms\":20,\"exit_code\":0,\"output\":\"Linux anil 6.8.0-117-generic #117~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu May  7 22:17:46 UTC  x86_64 x86_64 x86_64 GNU/Linux\\n\"}",
+  "status": 200
+}

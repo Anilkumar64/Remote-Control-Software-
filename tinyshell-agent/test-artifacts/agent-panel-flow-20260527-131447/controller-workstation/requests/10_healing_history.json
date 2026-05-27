@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "action_taken": "transition_heal",
+      "attempt_number": 1,
+      "component": "process",
+      "event_id": "293f68a1-c771-4a78-8d12-adbf05f94a25",
+      "iso8601_time": "2026-05-27T07:45:31Z",
+      "issue": "THREAD_LEAK_SUSPECTED",
+      "mode_at_time": "WATCH",
+      "resolved": false
+    },
+    {
+      "action_taken": "healed",
+      "attempt_number": 1,
+      "component": "ThreadPool",
+      "event_id": "048fb57a-458c-4656-af07-69d0ccd9b142",
+      "iso8601_time": "2026-05-27T07:45:31Z",
+      "issue": "THREAD_LEAK_SUSPECTED",
+      "mode_at_time": "HEAL",
+      "resolved": true
+    }
+  ],
+  "captured_at": "2026-05-27T07:45:31Z",
+  "method": "GET",
+  "path": "/control/healing/history",
+  "raw": "[{\"event_id\":\"293f68a1-c771-4a78-8d12-adbf05f94a25\",\"iso8601_time\":\"2026-05-27T07:45:31Z\",\"mode_at_time\":\"WATCH\",\"component\":\"process\",\"issue\":\"THREAD_LEAK_SUSPECTED\",\"action_taken\":\"transition_heal\",\"resolved\":false,\"attempt_number\":1},{\"event_id\":\"048fb57a-458c-4656-af07-69d0ccd9b142\",\"iso8601_time\":\"2026-05-27T07:45:31Z\",\"mode_at_time\":\"HEAL\",\"component\":\"ThreadPool\",\"issue\":\"THREAD_LEAK_SUSPECTED\",\"action_taken\":\"healed\",\"resolved\":true,\"attempt_number\":1}]",
+  "status": 200
+}

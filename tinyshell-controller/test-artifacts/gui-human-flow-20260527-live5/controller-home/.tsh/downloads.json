@@ -1,0 +1,11 @@
+[
+    {
+        "agent_name": "gui-human-agent-68741",
+        "downloaded_at": "2026-05-27T07:59:20Z",
+        "filename": "install_gui-human-agent-68741.sh",
+        "local_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/gui-human-agent-68741/install_gui-human-agent-68741.sh",
+        "size_bytes": 5545,
+        "state": "ok",
+        "type": "installer"
+    }
+]

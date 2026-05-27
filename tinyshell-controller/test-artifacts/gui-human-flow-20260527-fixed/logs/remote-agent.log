@@ -1,0 +1,14 @@
+[TinyShell] Starting server on port 36875
+[API] HTTPS API active on 127.0.0.1:36265
+[AgentEnrollment] Birth-locked call-home active -> https://152.59.201.138:8080
+[TinyShell] Agent ID:     dbf51fb2-cc49-4f97-a0fb-ddda46ee9c5b
+[TinyShell] TCP:          127.0.0.1:36875
+[TinyShell] HTTP API:     127.0.0.1:36265
+[TinyShell] Ready.
+[StunClient] discovered public endpoint 152.59.205.12:47651
+[AgentEnrollment] Public TCP endpoint: 152.59.205.12:36875
+[AgentEnrollment] STUN UDP endpoint: 152.59.205.12:47651
+[AgentEnrollment] WARNING: TURN not configured. This agent may be unreachable from the controller if it is behind NAT. Configure TURN via ops/setup_coturn.sh and rebuild.
+[AgentEnrollment] TCP connect failed for controller 152.59.201.138:8080
+[AgentEnrollment] Cannot reach controller https://152.59.201.138:8080 — attempt 1, retrying in 3s
+[Server] Shutdown complete

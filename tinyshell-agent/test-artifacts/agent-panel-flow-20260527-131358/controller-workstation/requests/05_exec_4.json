@@ -1,0 +1,14 @@
+{
+  "body": {
+    "duration_ms": 20,
+    "exit_code": 0,
+    "ok": true,
+    "output": "total 16\ndrwxr-xr-x  4 root      root      4096 May 22 14:42 .\ndrwxr-xr-x 20 root      root      4096 May 18 18:08 ..\ndrwxr-x--- 76 anilreddy anilreddy 4096 May 26 12:46 anilreddy\ndrwxr-x---  3 tsh-agent tsh-agent 4096 May 22 14:42 tsh-agent\n",
+    "worker": "agent-panel-flow-agent"
+  },
+  "captured_at": "2026-05-27T07:44:24Z",
+  "method": "POST",
+  "path": "/exec",
+  "raw": "{\"ok\":true,\"worker\":\"agent-panel-flow-agent\",\"duration_ms\":20,\"exit_code\":0,\"output\":\"total 16\\ndrwxr-xr-x  4 root      root      4096 May 22 14:42 .\\ndrwxr-xr-x 20 root      root      4096 May 18 18:08 ..\\ndrwxr-x--- 76 anilreddy anilreddy 4096 May 26 12:46 anilreddy\\ndrwxr-x---  3 tsh-agent tsh-agent 4096 May 22 14:42 tsh-agent\\n\"}",
+  "status": 200
+}

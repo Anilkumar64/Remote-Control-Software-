@@ -1,0 +1,36 @@
+{
+  "title": "TinyShell Agents",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "30s",
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "Active Connections",
+      "targets": [{"expr": "tsh_active_connections", "refId": "A"}]
+    },
+    {
+      "type": "timeseries",
+      "title": "Command Rate",
+      "targets": [
+        {"expr": "rate(tsh_commands_total{status=\"ok\"}[5m])", "refId": "A"},
+        {"expr": "rate(tsh_commands_total{status=\"error\"}[5m])", "refId": "B"}
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Command p99 Latency",
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.99, sum(rate(tsh_command_duration_ms_bucket[5m])) by (le))",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "type": "barchart",
+      "title": "Auth Failures by IP",
+      "targets": [{"expr": "increase(auth_failures_total[1h])", "refId": "A"}]
+    }
+  ]
+}

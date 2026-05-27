@@ -1,0 +1,25 @@
+[TinyShell] Starting server on port 47643
+[API] HTTPS API active on 127.0.0.1:58199
+[AgentEnrollment] Birth-locked call-home active -> https://127.0.0.1:36563
+[AgentEnrollment] TCP connect failed for controller 127.0.0.1:36563
+[AgentEnrollment] Cannot reach controller https://127.0.0.1:36563 — attempt 1, retrying in 3s
+[TinyShell] Agent ID:     ff9f2b1b-d8bd-41b4-97b1-da2ac6fb3ca9
+[TinyShell] TCP:          127.0.0.1:47643
+[TinyShell] HTTP API:     127.0.0.1:58199
+[TinyShell] Ready.
+[StunClient] Bad URI: 
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[AgentEnrollment] TCP connect failed for controller 127.0.0.1:36563
+[AgentEnrollment] Cannot reach controller https://127.0.0.1:36563 — attempt 2, retrying in 5s
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[AgentEnrollment] TCP connect failed for controller 127.0.0.1:36563
+[AgentEnrollment] Cannot reach controller https://127.0.0.1:36563 — attempt 3, retrying in 5s
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[AgentEnrollment] TCP connect failed for controller 127.0.0.1:36563
+[AgentEnrollment] Cannot reach controller https://127.0.0.1:36563 — attempt 4, retrying in 5s
+[AgentEnrollment] TCP connect failed for controller 127.0.0.1:36563
+[AgentEnrollment] Cannot reach controller https://127.0.0.1:36563 — attempt 5, retrying in 5s
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[Server] Shutdown complete

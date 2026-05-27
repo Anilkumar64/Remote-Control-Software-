@@ -1,0 +1,11 @@
+{
+  "body": {
+    "mutation_id": "agent-panel-mut-1",
+    "status": "queued"
+  },
+  "captured_at": "2026-05-27T07:45:25Z",
+  "method": "POST",
+  "path": "/control/mutate",
+  "raw": "{\"status\":\"queued\",\"mutation_id\":\"agent-panel-mut-1\"}",
+  "status": 202
+}

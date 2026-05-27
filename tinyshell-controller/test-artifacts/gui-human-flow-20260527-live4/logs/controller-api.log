@@ -1,0 +1,5 @@
+[API] HTTPS API active on 127.0.0.1:48445
+[TinyShell Controller API] Ready on 127.0.0.1:48445
+[HttpApi] failed to read HTTP request from 127.0.0.1
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[TinyShell Controller API] Shutdown complete

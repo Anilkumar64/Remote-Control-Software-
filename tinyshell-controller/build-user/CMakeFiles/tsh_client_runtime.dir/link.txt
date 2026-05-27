@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtsh_client_runtime.a CMakeFiles/tsh_client_runtime.dir/client/Client.cpp.o
+/usr/bin/ranlib libtsh_client_runtime.a

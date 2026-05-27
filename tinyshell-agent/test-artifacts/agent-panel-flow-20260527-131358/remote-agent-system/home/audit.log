@@ -1,0 +1,5 @@
+{"ts":"2026-05-27T07:44:19.822Z","user":"agent","action":"CONTROLLER_OFFLINE_DETECTED","resource":"controller","result":"enrollment_failed"}
+{"ts":"2026-05-27T07:44:19.837Z","user":"system","action":"CONTROLLER_UNREACHABLE","resource":"127.0.0.1:55727","result":"failed"}
+{"ts":"2026-05-27T07:44:24.208Z","user":"controller","action":"mutate_rejected","resource":"malformed mutation request","result":"bad_request"}
+{"ts":"2026-05-27T07:44:29.846Z","user":"system","action":"HEAL_MODE_TRANSITION","resource":"WATCH->HEAL 2026-05-27T07:44:29Z THREAD_LEAK_SUSPECTED","result":"ok"}
+{"ts":"2026-05-27T07:44:34.220Z","user":"system","action":"mutation_rolled_back","resource":"agent-panel-mut-1","result":"improvement=22.207237 correctness=failed"}

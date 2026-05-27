@@ -1,0 +1,19 @@
+[
+    {
+        "agent_id": "a1-agent",
+        "agent_name": "a1-agent",
+        "client_cert_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/a1-agent/agent_certs/server.crt",
+        "client_key_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/a1-agent/agent_certs/server.key",
+        "controller_url": "https://127.0.0.1:47051",
+        "created_at": "2026-05-27T07:49:51Z",
+        "installer_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/a1-agent/install_a1-agent.sh",
+        "local_only": true,
+        "nickname": "a1-agent",
+        "permissions": "install_logs,metrics,command_after_approval",
+        "security_state": "pending_install",
+        "server_pubkey_sha256": "fd494117cdbcbbea64e95adecb780f4960e8e5dcb810eb1b6f564f5aeb2f352d",
+        "service_status": "pending_install",
+        "status": "awaiting_install",
+        "trust_state": "token_issued"
+    }
+]

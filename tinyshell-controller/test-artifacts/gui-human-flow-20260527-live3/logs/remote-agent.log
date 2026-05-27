@@ -1,0 +1,20 @@
+[TinyShell] Starting server on port 43959
+[API] HTTPS API active on 127.0.0.1:57259
+[AgentEnrollment] Birth-locked call-home active -> https://127.0.0.1:41471
+[TinyShell] Agent ID:     327ccfc7-4e6f-4c01-aca6-a17810b4eadc
+[TinyShell] TCP:          127.0.0.1:43959
+[TinyShell] HTTP API:     127.0.0.1:57259
+[TinyShell] Ready.
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[StunClient] No response from STUN server
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[StunClient] No response from STUN server
+[AgentEnrollment] Waiting for approval... attempt 1 state=pending_approval
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[HttpApi] TLS accept failed error=error:0A000126:SSL routines::unexpected eof while reading
+[StunClient] No response from STUN server
+[AgentEnrollment] Waiting for approval... attempt 2 state=pending_approval
+[Server] Shutdown complete

@@ -1,0 +1,10 @@
+{
+  "body": {
+    "clients": []
+  },
+  "captured_at": "2026-05-27T07:45:25Z",
+  "method": "GET",
+  "path": "/control/connected",
+  "raw": "{\"clients\":[]}",
+  "status": 200
+}

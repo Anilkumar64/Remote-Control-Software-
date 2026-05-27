@@ -1,0 +1,10 @@
+{
+  "body": {
+    "error": "bad_request"
+  },
+  "captured_at": "2026-05-27T07:44:24Z",
+  "method": "POST",
+  "path": "/control/mutate",
+  "raw": "{\"error\":\"bad_request\"}",
+  "status": 400
+}

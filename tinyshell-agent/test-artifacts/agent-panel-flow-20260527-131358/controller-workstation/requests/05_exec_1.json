@@ -1,0 +1,14 @@
+{
+  "body": {
+    "duration_ms": 20,
+    "exit_code": 0,
+    "ok": true,
+    "output": "anilreddy\n",
+    "worker": "agent-panel-flow-agent"
+  },
+  "captured_at": "2026-05-27T07:44:24Z",
+  "method": "POST",
+  "path": "/exec",
+  "raw": "{\"ok\":true,\"worker\":\"agent-panel-flow-agent\",\"duration_ms\":20,\"exit_code\":0,\"output\":\"anilreddy\\n\"}",
+  "status": 200
+}

@@ -1,0 +1,2 @@
+{"ts":"2026-05-27T08:05:06.555Z","user":"agent","action":"CONTROLLER_OFFLINE_DETECTED","resource":"controller","result":"enrollment_failed"}
+{"ts":"2026-05-27T08:05:07.984Z","user":"system","action":"CONTROLLER_UNREACHABLE","resource":"152.59.201.138:8080","result":"failed"}

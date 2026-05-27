@@ -1,0 +1,39 @@
+{
+  "body": {
+    "entries": [
+      {
+        "action": "CONTROLLER_OFFLINE_DETECTED",
+        "resource": "controller",
+        "result": "enrollment_failed",
+        "ts": "2026-05-27T07:44:19.822Z",
+        "user": "agent"
+      },
+      {
+        "action": "CONTROLLER_UNREACHABLE",
+        "resource": "127.0.0.1:55727",
+        "result": "failed",
+        "ts": "2026-05-27T07:44:19.837Z",
+        "user": "system"
+      },
+      {
+        "action": "mutate_rejected",
+        "resource": "malformed mutation request",
+        "result": "bad_request",
+        "ts": "2026-05-27T07:44:24.208Z",
+        "user": "controller"
+      },
+      {
+        "action": "HEAL_MODE_TRANSITION",
+        "resource": "WATCH->HEAL 2026-05-27T07:44:29Z THREAD_LEAK_SUSPECTED",
+        "result": "ok",
+        "ts": "2026-05-27T07:44:29.846Z",
+        "user": "system"
+      }
+    ]
+  },
+  "captured_at": "2026-05-27T07:44:30Z",
+  "method": "GET",
+  "path": "/audit-log",
+  "raw": "{\"entries\":[{\"ts\":\"2026-05-27T07:44:19.822Z\",\"user\":\"agent\",\"action\":\"CONTROLLER_OFFLINE_DETECTED\",\"resource\":\"controller\",\"result\":\"enrollment_failed\"},{\"ts\":\"2026-05-27T07:44:19.837Z\",\"user\":\"system\",\"action\":\"CONTROLLER_UNREACHABLE\",\"resource\":\"127.0.0.1:55727\",\"result\":\"failed\"},{\"ts\":\"2026-05-27T07:44:24.208Z\",\"user\":\"controller\",\"action\":\"mutate_rejected\",\"resource\":\"malformed mutation request\",\"result\":\"bad_request\"},{\"ts\":\"2026-05-27T07:44:29.846Z\",\"user\":\"system\",\"action\":\"HEAL_MODE_TRANSITION\",\"resource\":\"WATCH->HEAL 2026-05-27T07:44:29Z THREAD_LEAK_SUSPECTED\",\"result\":\"ok\"}]}",
+  "status": 200
+}

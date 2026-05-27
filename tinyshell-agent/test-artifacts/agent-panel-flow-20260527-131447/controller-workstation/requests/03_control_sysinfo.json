@@ -1,0 +1,300 @@
+{
+  "body": {
+    "agent_id": "ff9f2b1b-d8bd-41b4-97b1-da2ac6fb3ca9",
+    "agent_name": "anil",
+    "cpu_cores": 8,
+    "cpu_model": "11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz",
+    "disks": [
+      {
+        "mount": "/",
+        "pct": 47.103,
+        "total_gb": 341.029,
+        "used_gb": 160.635
+      },
+      {
+        "mount": "/snap/bare/5",
+        "pct": 100,
+        "total_gb": 0.000131072,
+        "used_gb": 0.000131072
+      },
+      {
+        "mount": "/snap/canonical-livepatch/393",
+        "pct": 100,
+        "total_gb": 0.0141558,
+        "used_gb": 0.0141558
+      },
+      {
+        "mount": "/snap/canonical-livepatch/406",
+        "pct": 100,
+        "total_gb": 0.0141558,
+        "used_gb": 0.0141558
+      },
+      {
+        "mount": "/snap/core/17284",
+        "pct": 100,
+        "total_gb": 0.110363,
+        "used_gb": 0.110363
+      },
+      {
+        "mount": "/snap/core/17292",
+        "pct": 100,
+        "total_gb": 0.110363,
+        "used_gb": 0.110363
+      },
+      {
+        "mount": "/snap/core18/2979",
+        "pct": 100,
+        "total_gb": 0.058196,
+        "used_gb": 0.058196
+      },
+      {
+        "mount": "/snap/core18/2999",
+        "pct": 100,
+        "total_gb": 0.058196,
+        "used_gb": 0.058196
+      },
+      {
+        "mount": "/snap/core20/2769",
+        "pct": 100,
+        "total_gb": 0.0669778,
+        "used_gb": 0.0669778
+      },
+      {
+        "mount": "/snap/core20/2866",
+        "pct": 100,
+        "total_gb": 0.0669778,
+        "used_gb": 0.0669778
+      },
+      {
+        "mount": "/snap/core22/2339",
+        "pct": 100,
+        "total_gb": 0.0775946,
+        "used_gb": 0.0775946
+      },
+      {
+        "mount": "/snap/core22/2411",
+        "pct": 100,
+        "total_gb": 0.0775946,
+        "used_gb": 0.0775946
+      },
+      {
+        "mount": "/snap/core24/1587",
+        "pct": 100,
+        "total_gb": 0.0701235,
+        "used_gb": 0.0701235
+      },
+      {
+        "mount": "/snap/core24/1643",
+        "pct": 100,
+        "total_gb": 0.0701235,
+        "used_gb": 0.0701235
+      },
+      {
+        "mount": "/snap/discord/283",
+        "pct": 100,
+        "total_gb": 0.187171,
+        "used_gb": 0.187171
+      },
+      {
+        "mount": "/snap/discord/284",
+        "pct": 100,
+        "total_gb": 0.187171,
+        "used_gb": 0.187171
+      },
+      {
+        "mount": "/snap/genact/62",
+        "pct": 100,
+        "total_gb": 0.00209715,
+        "used_gb": 0.00209715
+      },
+      {
+        "mount": "/snap/gnome-42-2204/226",
+        "pct": 100,
+        "total_gb": 0.541327,
+        "used_gb": 0.541327
+      },
+      {
+        "mount": "/snap/gnome-42-2204/247",
+        "pct": 100,
+        "total_gb": 0.557187,
+        "used_gb": 0.557187
+      },
+      {
+        "mount": "/snap/gnome-46-2404/145",
+        "pct": 100,
+        "total_gb": 0.702415,
+        "used_gb": 0.702415
+      },
+      {
+        "mount": "/snap/gnome-46-2404/153",
+        "pct": 100,
+        "total_gb": 0.635568,
+        "used_gb": 0.635568
+      },
+      {
+        "mount": "/snap/gtk2-common-themes/13",
+        "pct": 100,
+        "total_gb": 0.000262144,
+        "used_gb": 0.000262144
+      },
+      {
+        "mount": "/snap/gtk-common-themes/1535",
+        "pct": 100,
+        "total_gb": 0.0962068,
+        "used_gb": 0.0962068
+      },
+      {
+        "mount": "/snap/joplin/150",
+        "pct": 100,
+        "total_gb": 0.0799539,
+        "used_gb": 0.0799539
+      },
+      {
+        "mount": "/snap/libreoffice/369",
+        "pct": 100,
+        "total_gb": 1.26091,
+        "used_gb": 1.26091
+      },
+      {
+        "mount": "/snap/libreoffice/373",
+        "pct": 100,
+        "total_gb": 1.26511,
+        "used_gb": 1.26511
+      },
+      {
+        "mount": "/snap/mesa-2404/1165",
+        "pct": 100,
+        "total_gb": 0.414188,
+        "used_gb": 0.414188
+      },
+      {
+        "mount": "/snap/postman/360",
+        "pct": 100,
+        "total_gb": 0.182977,
+        "used_gb": 0.182977
+      },
+      {
+        "mount": "/snap/postman/362",
+        "pct": 100,
+        "total_gb": 0.183108,
+        "used_gb": 0.183108
+      },
+      {
+        "mount": "/snap/radare2/2909",
+        "pct": 100,
+        "total_gb": 0.203817,
+        "used_gb": 0.203817
+      },
+      {
+        "mount": "/snap/snap-store/1216",
+        "pct": 100,
+        "total_gb": 0.0128451,
+        "used_gb": 0.0128451
+      },
+      {
+        "mount": "/snap/snapd/26382",
+        "pct": 100,
+        "total_gb": 0.0507249,
+        "used_gb": 0.0507249
+      },
+      {
+        "mount": "/snap/snapd/26865",
+        "pct": 100,
+        "total_gb": 0.0517734,
+        "used_gb": 0.0517734
+      },
+      {
+        "mount": "/snap/snapd-desktop-integration/357",
+        "pct": 100,
+        "total_gb": 0.00065536,
+        "used_gb": 0.00065536
+      },
+      {
+        "mount": "/snap/snapd-desktop-integration/361",
+        "pct": 100,
+        "total_gb": 0.00065536,
+        "used_gb": 0.00065536
+      },
+      {
+        "mount": "/snap/spotify/95",
+        "pct": 100,
+        "total_gb": 0.184287,
+        "used_gb": 0.184287
+      },
+      {
+        "mount": "/snap/telegram-desktop/6986",
+        "pct": 100,
+        "total_gb": 0.0904397,
+        "used_gb": 0.0904397
+      },
+      {
+        "mount": "/snap/telegram-desktop/6994",
+        "pct": 100,
+        "total_gb": 0.0904397,
+        "used_gb": 0.0904397
+      },
+      {
+        "mount": "/snap/transmission/118",
+        "pct": 100,
+        "total_gb": 0.00314573,
+        "used_gb": 0.00314573
+      },
+      {
+        "mount": "/boot/efi",
+        "pct": 10.17,
+        "total_gb": 1.31442,
+        "used_gb": 0.133677
+      },
+      {
+        "mount": "/snap/spotify/96",
+        "pct": 100,
+        "total_gb": 0.183763,
+        "used_gb": 0.183763
+      },
+      {
+        "mount": "/media/anilreddy/Anil-Volume",
+        "pct": 59.4775,
+        "total_gb": 161.062,
+        "used_gb": 95.7959
+      },
+      {
+        "mount": "/snap/core26/374",
+        "pct": 100,
+        "total_gb": 0.0630456,
+        "used_gb": 0.0630456
+      },
+      {
+        "mount": "/snap/radare2/2920",
+        "pct": 100,
+        "total_gb": 0.204341,
+        "used_gb": 0.204341
+      }
+    ],
+    "hostname": "anil",
+    "interfaces": [
+      {
+        "name": "enp2s0",
+        "rx_bytes": 0,
+        "tx_bytes": 0
+      },
+      {
+        "name": "wlp0s20f3",
+        "rx_bytes": 34794094759,
+        "tx_bytes": 2850075790
+      }
+    ],
+    "kernel": "Linux version 6.8.0-117-generic (buildd@lcy02-amd64-080) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #117~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu May  7 22:17:46 UTC ",
+    "load_1": 6.81,
+    "load_15": 10.08,
+    "load_5": 13.57,
+    "mem_available_kb": 5212172,
+    "mem_total_kb": 12026812,
+    "mem_used_kb": 6814640,
+    "uptime_s": 369275
+  },
+  "captured_at": "2026-05-27T07:45:25Z",
+  "method": "GET",
+  "path": "/control/sysinfo",
+  "raw": "{\"agent_id\":\"ff9f2b1b-d8bd-41b4-97b1-da2ac6fb3ca9\",\"agent_name\":\"anil\",\"hostname\":\"anil\",\"kernel\":\"Linux version 6.8.0-117-generic (buildd@lcy02-amd64-080) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #117~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu May  7 22:17:46 UTC \",\"uptime_s\":369275,\"load_1\":6.81,\"load_5\":13.57,\"load_15\":10.08,\"cpu_model\":\"11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz\",\"cpu_cores\":8,\"mem_total_kb\":12026812,\"mem_used_kb\":6814640,\"mem_available_kb\":5212172,\"disks\":[{\"mount\":\"/\",\"used_gb\":160.635,\"total_gb\":341.029,\"pct\":47.103},{\"mount\":\"/snap/bare/5\",\"used_gb\":0.000131072,\"total_gb\":0.000131072,\"pct\":100},{\"mount\":\"/snap/canonical-livepatch/393\",\"used_gb\":0.0141558,\"total_gb\":0.0141558,\"pct\":100},{\"mount\":\"/snap/canonical-livepatch/406\",\"used_gb\":0.0141558,\"total_gb\":0.0141558,\"pct\":100},{\"mount\":\"/snap/core/17284\",\"used_gb\":0.110363,\"total_gb\":0.110363,\"pct\":100},{\"mount\":\"/snap/core/17292\",\"used_gb\":0.110363,\"total_gb\":0.110363,\"pct\":100},{\"mount\":\"/snap/core18/2979\",\"used_gb\":0.058196,\"total_gb\":0.058196,\"pct\":100},{\"mount\":\"/snap/core18/2999\",\"used_gb\":0.058196,\"total_gb\":0.058196,\"pct\":100},{\"mount\":\"/snap/core20/2769\",\"used_gb\":0.0669778,\"total_gb\":0.0669778,\"pct\":100},{\"mount\":\"/snap/core20/2866\",\"used_gb\":0.0669778,\"total_gb\":0.0669778,\"pct\":100},{\"mount\":\"/snap/core22/2339\",\"used_gb\":0.0775946,\"total_gb\":0.0775946,\"pct\":100},{\"mount\":\"/snap/core22/2411\",\"used_gb\":0.0775946,\"total_gb\":0.0775946,\"pct\":100},{\"mount\":\"/snap/core24/1587\",\"used_gb\":0.0701235,\"total_gb\":0.0701235,\"pct\":100},{\"mount\":\"/snap/core24/1643\",\"used_gb\":0.0701235,\"total_gb\":0.0701235,\"pct\":100},{\"mount\":\"/snap/discord/283\",\"used_gb\":0.187171,\"total_gb\":0.187171,\"pct\":100},{\"mount\":\"/snap/discord/284\",\"used_gb\":0.187171,\"total_gb\":0.187171,\"pct\":100},{\"mount\":\"/snap/genact/62\",\"used_gb\":0.00209715,\"total_gb\":0.00209715,\"pct\":100},{\"mount\":\"/snap/gnome-42-2204/226\",\"used_gb\":0.541327,\"total_gb\":0.541327,\"pct\":100},{\"mount\":\"/snap/gnome-42-2204/247\",\"used_gb\":0.557187,\"total_gb\":0.557187,\"pct\":100},{\"mount\":\"/snap/gnome-46-2404/145\",\"used_gb\":0.702415,\"total_gb\":0.702415,\"pct\":100},{\"mount\":\"/snap/gnome-46-2404/153\",\"used_gb\":0.635568,\"total_gb\":0.635568,\"pct\":100},{\"mount\":\"/snap/gtk2-common-themes/13\",\"used_gb\":0.000262144,\"total_gb\":0.000262144,\"pct\":100},{\"mount\":\"/snap/gtk-common-themes/1535\",\"used_gb\":0.0962068,\"total_gb\":0.0962068,\"pct\":100},{\"mount\":\"/snap/joplin/150\",\"used_gb\":0.0799539,\"total_gb\":0.0799539,\"pct\":100},{\"mount\":\"/snap/libreoffice/369\",\"used_gb\":1.26091,\"total_gb\":1.26091,\"pct\":100},{\"mount\":\"/snap/libreoffice/373\",\"used_gb\":1.26511,\"total_gb\":1.26511,\"pct\":100},{\"mount\":\"/snap/mesa-2404/1165\",\"used_gb\":0.414188,\"total_gb\":0.414188,\"pct\":100},{\"mount\":\"/snap/postman/360\",\"used_gb\":0.182977,\"total_gb\":0.182977,\"pct\":100},{\"mount\":\"/snap/postman/362\",\"used_gb\":0.183108,\"total_gb\":0.183108,\"pct\":100},{\"mount\":\"/snap/radare2/2909\",\"used_gb\":0.203817,\"total_gb\":0.203817,\"pct\":100},{\"mount\":\"/snap/snap-store/1216\",\"used_gb\":0.0128451,\"total_gb\":0.0128451,\"pct\":100},{\"mount\":\"/snap/snapd/26382\",\"used_gb\":0.0507249,\"total_gb\":0.0507249,\"pct\":100},{\"mount\":\"/snap/snapd/26865\",\"used_gb\":0.0517734,\"total_gb\":0.0517734,\"pct\":100},{\"mount\":\"/snap/snapd-desktop-integration/357\",\"used_gb\":0.00065536,\"total_gb\":0.00065536,\"pct\":100},{\"mount\":\"/snap/snapd-desktop-integration/361\",\"used_gb\":0.00065536,\"total_gb\":0.00065536,\"pct\":100},{\"mount\":\"/snap/spotify/95\",\"used_gb\":0.184287,\"total_gb\":0.184287,\"pct\":100},{\"mount\":\"/snap/telegram-desktop/6986\",\"used_gb\":0.0904397,\"total_gb\":0.0904397,\"pct\":100},{\"mount\":\"/snap/telegram-desktop/6994\",\"used_gb\":0.0904397,\"total_gb\":0.0904397,\"pct\":100},{\"mount\":\"/snap/transmission/118\",\"used_gb\":0.00314573,\"total_gb\":0.00314573,\"pct\":100},{\"mount\":\"/boot/efi\",\"used_gb\":0.133677,\"total_gb\":1.31442,\"pct\":10.17},{\"mount\":\"/snap/spotify/96\",\"used_gb\":0.183763,\"total_gb\":0.183763,\"pct\":100},{\"mount\":\"/media/anilreddy/Anil-Volume\",\"used_gb\":95.7959,\"total_gb\":161.062,\"pct\":59.4775},{\"mount\":\"/snap/core26/374\",\"used_gb\":0.0630456,\"total_gb\":0.0630456,\"pct\":100},{\"mount\":\"/snap/radare2/2920\",\"used_gb\":0.204341,\"total_gb\":0.204341,\"pct\":100}],\"interfaces\":[{\"name\":\"enp2s0\",\"rx_bytes\":0,\"tx_bytes\":0},{\"name\":\"wlp0s20f3\",\"rx_bytes\":34794094759,\"tx_bytes\":2850075790}]}",
+  "status": 200
+}

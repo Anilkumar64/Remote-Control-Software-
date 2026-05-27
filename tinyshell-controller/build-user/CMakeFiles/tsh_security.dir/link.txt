@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtsh_security.a CMakeFiles/tsh_security.dir/common/SecureChannel.cpp.o
+/usr/bin/ranlib libtsh_security.a

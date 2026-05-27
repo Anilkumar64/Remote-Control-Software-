@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+BACKUP_ROOT="${TSH_BACKUP_ROOT:-/backup/tsh}"
+CONTROLLER_DIR="${TSH_CONTROLLER_DIR:-/opt/tinyshell-controller}"
+BACKUP_DIR="$BACKUP_ROOT/$(date +%Y-%m-%d)"
+mkdir -p "$BACKUP_DIR"
+chmod 700 "$BACKUP_DIR"
+
+if [[ -f "$HOME/.tsh/trusted_controllers" ]]; then
+  cp "$HOME/.tsh/trusted_controllers" "$BACKUP_DIR/"
+fi
+
+if [[ -f "$CONTROLLER_DIR/state/agents.json" ]]; then
+  cp "$CONTROLLER_DIR/state/agents.json" "$BACKUP_DIR/"
+fi
+
+if [[ -n "${TSH_BACKUP_PUBKEY:-}" && -f "$BACKUP_DIR/agents.json" ]]; then
+  age -r "$TSH_BACKUP_PUBKEY" "$BACKUP_DIR/agents.json" > "$BACKUP_DIR/agents.json.age"
+  chmod 600 "$BACKUP_DIR/agents.json.age"
+  rm -f "$BACKUP_DIR/agents.json"
+fi

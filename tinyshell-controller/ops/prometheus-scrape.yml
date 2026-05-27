@@ -1,0 +1,11 @@
+scrape_configs:
+  - job_name: tinyshell_agents
+    scheme: https
+    tls_config:
+      insecure_skip_verify: false
+      ca_file: /etc/prometheus/tsh-ca.crt
+    bearer_token_file: /etc/prometheus/secrets/tsh_viewer_token
+    static_configs:
+      - targets:
+          - agent-host-1:8080
+          - agent-host-2:8080

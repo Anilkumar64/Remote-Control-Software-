@@ -1,0 +1,14 @@
+{
+  "body": {
+    "duration_ms": 30,
+    "exit_code": 0,
+    "ok": true,
+    "output": "Filesystem      Size  Used Avail Use% Mounted on\ntmpfs           1.2G  5.1M  1.2G   1% /run\n/dev/nvme0n1p2  318G  150G  152G  50% /\ntmpfs           5.8G  141M  5.6G   3% /dev/shm\ntmpfs           5.0M  4.0K  5.0M   1% /run/lock\nefivarfs        184K  153K   27K  86% /sys/firmware/efi/efivars\ntmpfs           5.8G     0  5.8G   0% /run/qemu\n/dev/nvme0n1p1  1.3G  128M  1.1G  11% /boot/efi\ntmpfs           1.2G  7.8M  1.2G   1% /run/user/1000\n/dev/nvme0n1p4  151G   90G   61G  60% /media/anilreddy/Anil-Volume\n",
+    "worker": "agent-panel-flow-agent"
+  },
+  "captured_at": "2026-05-27T07:45:25Z",
+  "method": "POST",
+  "path": "/exec",
+  "raw": "{\"ok\":true,\"worker\":\"agent-panel-flow-agent\",\"duration_ms\":30,\"exit_code\":0,\"output\":\"Filesystem      Size  Used Avail Use% Mounted on\\ntmpfs           1.2G  5.1M  1.2G   1% /run\\n/dev/nvme0n1p2  318G  150G  152G  50% /\\ntmpfs           5.8G  141M  5.6G   3% /dev/shm\\ntmpfs           5.0M  4.0K  5.0M   1% /run/lock\\nefivarfs        184K  153K   27K  86% /sys/firmware/efi/efivars\\ntmpfs           5.8G     0  5.8G   0% /run/qemu\\n/dev/nvme0n1p1  1.3G  128M  1.1G  11% /boot/efi\\ntmpfs           1.2G  7.8M  1.2G   1% /run/user/1000\\n/dev/nvme0n1p4  151G   90G   61G  60% /media/anilreddy/Anil-Volume\\n\"}",
+  "status": 200
+}

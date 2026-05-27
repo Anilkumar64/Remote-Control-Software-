@@ -1,0 +1,13 @@
+{
+  "body": {
+    "active_http_requests": 1,
+    "api_requests_total": 6,
+    "status": "ok",
+    "uptime_s": 4
+  },
+  "captured_at": "2026-05-27T07:44:23Z",
+  "method": "GET",
+  "path": "/control/health",
+  "raw": "{\"status\":\"ok\",\"uptime_s\":4,\"active_http_requests\":1,\"api_requests_total\":6}",
+  "status": 200
+}

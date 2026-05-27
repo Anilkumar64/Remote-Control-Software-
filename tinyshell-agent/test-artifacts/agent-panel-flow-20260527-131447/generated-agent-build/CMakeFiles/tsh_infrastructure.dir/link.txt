@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtsh_infrastructure.a CMakeFiles/tsh_infrastructure.dir/common/ProcReader.cpp.o
+/usr/bin/ranlib libtsh_infrastructure.a

@@ -1,0 +1,19 @@
+#pragma once
+
+namespace tsh {
+namespace birth {
+
+constexpr const char *CONTROLLER_URL = "%%CONTROLLER_URL%%";
+constexpr const char *ENROLLMENT_TOKEN = "%%ENROLLMENT_TOKEN%%";
+constexpr const char* STUN_SERVER_URL  = "@STUN_SERVER_URL@";
+constexpr const char* TURN_SERVER_URL  = "@TURN_SERVER_URL@";
+constexpr const char* TURN_USERNAME    = "@TURN_USERNAME@";
+constexpr const char* TURN_PASSWORD    = "@TURN_PASSWORD@";
+constexpr const char *AGENT_DISPLAY_NAME = "%%AGENT_DISPLAY_NAME%%";
+
+constexpr const char *CONTROLLER_ID = "%%CONTROLLER_ID%%";
+constexpr const char *CONTROLLER_CERT_SHA256 = "%%CONTROLLER_CERT_SHA256%%";
+constexpr const char *MUTATION_RULEBOOK_JSON = "@MUTATION_RULEBOOK_JSON@";
+
+} // namespace birth
+} // namespace tsh

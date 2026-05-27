@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,-z,relro,-z,now -pie CMakeFiles/tsh_controller.dir/client/main.cpp.o -o tsh_controller  libtsh_client_runtime.a libtsh_security.a /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so 

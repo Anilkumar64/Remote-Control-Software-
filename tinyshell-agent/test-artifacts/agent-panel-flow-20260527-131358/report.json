@@ -1,0 +1,77 @@
+{
+  "agent_api": "https://127.0.0.1:43053",
+  "artifact_dir": "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358",
+  "cases": [
+    {
+      "elapsed_ms": 124,
+      "name": "agent_panel_boots_from_fake_install",
+      "status": "passed"
+    },
+    {
+      "elapsed_ms": 20,
+      "name": "controller_reads_sysinfo_and_connection_state",
+      "status": "passed"
+    },
+    {
+      "elapsed_ms": 141,
+      "name": "controller_executes_commands_and_agent_emits_events",
+      "status": "passed"
+    },
+    {
+      "elapsed_ms": 6115,
+      "name": "mutation_self_healing_audit_and_metrics_are_live",
+      "status": "passed"
+    },
+    {
+      "elapsed_ms": 12937,
+      "name": "agent_panel_renders_controller_requests",
+      "status": "passed"
+    }
+  ],
+  "cert_sha256": "40e1a7ba2dc4be89219372789fdede17ac7fdb938934a5c0fbed1e6a6b82fd73",
+  "controller_request_transcripts": [
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/01_healthz.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/02_control_health.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/03_control_sysinfo.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/04_control_connected.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/05_exec_1.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/05_exec_2.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/05_exec_3.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/05_exec_4.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/06_control_events_after_exec.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/07_bad_mutation_rejected.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/08_signed_mutation_queued.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/09_mutation_status_shadow.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/10_healing_history.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/11_audit_log.json",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation/requests/12_metrics.json"
+  ],
+  "event_count_seen": 12,
+  "executed_commands": [
+    "whoami",
+    "uname -a",
+    "df -h",
+    "ls -la /home"
+  ],
+  "fake_locations": {
+    "controller_workstation": "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/controller-workstation",
+    "installed_agent": "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/remote-agent-system/bin/tsh_agent",
+    "installed_agent_panel": "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/remote-agent-system/bin/tsh_agent_panel",
+    "remote_agent_system": "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/remote-agent-system"
+  },
+  "generated_at": "2026-05-27T07:44:43Z",
+  "healing_events_seen": 2,
+  "logs": [
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/logs/agent-panel.log",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/logs/agent.log"
+  ],
+  "mutation_id": "agent-panel-mut-1",
+  "screenshots": [
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/screenshots/01_agent_panel_overview_initial.png",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/screenshots/02_overview_after_controller_requests.png",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/screenshots/03_host_telemetry_sysinfo.png",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/screenshots/04_command_audit_exec_evidence.png",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/screenshots/05_live_events_controller_requests.png",
+    "/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/screenshots/06_controller_access_page.png"
+  ]
+}

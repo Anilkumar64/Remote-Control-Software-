@@ -1,0 +1,41 @@
+[
+    {
+        "agent_id": "a1-agent",
+        "agent_name": "a1-agent",
+        "client_cert_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/a1-agent/agent_certs/server.crt",
+        "client_key_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/a1-agent/agent_certs/server.key",
+        "controller_url": "https://127.0.0.1:47571",
+        "created_at": "2026-05-27T08:09:39Z",
+        "installer_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/a1-agent/install_a1-agent.sh",
+        "local_only": true,
+        "nickname": "a1-agent",
+        "permissions": "install_logs,metrics,command_after_approval",
+        "security_state": "pending_install",
+        "server_pubkey_sha256": "fd494117cdbcbbea64e95adecb780f4960e8e5dcb810eb1b6f564f5aeb2f352d",
+        "service_status": "pending_install",
+        "status": "awaiting_install",
+        "trust_state": "token_issued"
+    },
+    {
+        "agent_id": "t1",
+        "agent_name": "t1",
+        "api_token": "2415a184bfaeddc7816a1b1e21398413dd0049ebe15fecc5fe2f37fb92b1890b",
+        "client_cert_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/t1/agent_certs/server.crt",
+        "client_key_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/t1/agent_certs/server.key",
+        "controller_url": "https://127.0.0.1:47571",
+        "cpu_cores": 0,
+        "created_at": "2026-05-27T08:09:39Z",
+        "disk_gb": 0,
+        "id": "t1",
+        "installer_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/t1/install_t1.sh",
+        "local_only": true,
+        "nickname": "t1",
+        "permissions": "install_logs,metrics,command_after_approval",
+        "ram_mb": 0,
+        "security_state": "pending_install",
+        "server_pubkey_sha256": "3e240a2d4357d31fb55b103a21805e31c0cb681af85b447cb6ccf7c0ad7fced9",
+        "service_status": "pending_install",
+        "status": "awaiting_install",
+        "trust_state": "token_issued"
+    }
+]

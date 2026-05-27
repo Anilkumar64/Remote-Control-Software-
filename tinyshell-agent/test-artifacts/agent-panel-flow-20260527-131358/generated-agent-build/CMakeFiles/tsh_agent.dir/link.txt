@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 -g -DNDEBUG CMakeFiles/tsh_agent.dir/server/main.cpp.o -o tsh_agent  libtsh_agent_runtime.a libtsh_security.a libtsh_infrastructure.a /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so 

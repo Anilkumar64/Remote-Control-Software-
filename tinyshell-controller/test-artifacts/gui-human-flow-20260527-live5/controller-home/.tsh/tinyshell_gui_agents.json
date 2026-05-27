@@ -1,0 +1,91 @@
+[
+    {
+        "agent_id": "a1-agent",
+        "agent_name": "a1-agent",
+        "client_cert_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/a1-agent/agent_certs/server.crt",
+        "client_key_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/a1-agent/agent_certs/server.key",
+        "controller_url": "https://127.0.0.1:58561",
+        "created_at": "2026-05-27T07:59:02Z",
+        "installer_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/a1-agent/install_a1-agent.sh",
+        "local_only": true,
+        "nickname": "a1-agent",
+        "permissions": "install_logs,metrics,command_after_approval",
+        "security_state": "pending_install",
+        "server_pubkey_sha256": "fd494117cdbcbbea64e95adecb780f4960e8e5dcb810eb1b6f564f5aeb2f352d",
+        "service_status": "pending_install",
+        "status": "awaiting_install",
+        "trust_state": "token_issued"
+    },
+    {
+        "agent_id": "gui-human-agent-68741",
+        "agent_name": "gui-human-agent-68741",
+        "api_token": "bd6b3069f86ad58870e5f7380bf6000f5071dc0545e671a8503a25f6e11914a0",
+        "arch": "x86_64",
+        "client_cert_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/gui-human-agent-68741/agent_certs/server.crt",
+        "client_key_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/gui-human-agent-68741/agent_certs/server.key",
+        "connect_attempt": 2,
+        "controller_url": "https://127.0.0.1:58561",
+        "cpu_cores": 8,
+        "cpu_percent": 18.158,
+        "created_at": "2026-05-27T13:29:22.716",
+        "disk_gb": 0,
+        "disk_total_bytes": 341029081088,
+        "disk_used_bytes": 160393363456,
+        "fingerprint": "1efe6c83db36b90866956f87cf2fb461fe0406f7086a39759b405caf7d4f97ca",
+        "healing_history": [
+            {
+                "action": "force_reconnect",
+                "event_id": "gui-heal-1",
+                "issue": "CONTROLLER_UNREACHABLE",
+                "mode": "RECOVER",
+                "result": "recovered",
+                "timestamp": "2026-05-27T07:59:27Z"
+            }
+        ],
+        "healing_history_json": [
+            "{\"event_id\":\"gui-heal-1\",\"issue\":\"CONTROLLER_UNREACHABLE\",\"action\":\"force_reconnect\",\"result\":\"recovered\"}"
+        ],
+        "hostname": "anil",
+        "id": "gui-human-agent-68741",
+        "install_event": "install_complete",
+        "install_event_time": "2026-05-27T13:29:22.716",
+        "installed_at": "2026-05-27T07:59:27Z",
+        "installer_path": "/home/anilreddy/Desktop/Remote Software/tinyshell-controller/dist/gui-human-agent-68741/install_gui-human-agent-68741.sh",
+        "ip": "127.0.0.1",
+        "kernel": "6.8.0-117-generic",
+        "last_seen": "2026-05-27T13:29:42.328",
+        "mem_percent": 54.5182,
+        "mtls_port": 51505,
+        "mutation_history": [
+            {
+                "action": "throttle_exec_rate",
+                "mutation_id": "gui-mut-1",
+                "result": "accepted",
+                "rule_id": "rule-gui",
+                "timestamp": "2026-05-27T07:59:27Z"
+            }
+        ],
+        "mutation_history_json": [
+            "{\"mutation_id\":\"gui-mut-1\",\"rule_id\":\"rule-gui\",\"action\":\"throttle_exec_rate\",\"result\":\"accepted\"}"
+        ],
+        "nat_traversal_risk": "none",
+        "nickname": "gui-human-agent-68741",
+        "os": "Ubuntu 22.04.5 LTS",
+        "permissions": "install_logs,metrics,command_after_approval",
+        "public_ip": "127.0.0.1",
+        "public_port": 33687,
+        "public_tcp_port": 33687,
+        "public_udp_port": 0,
+        "ram_mb": 0,
+        "security_state": "enrolled",
+        "server_pubkey_sha256": "e37724e59990a4916da44a868239234824e620f53e4327a683e7a9f3579c5e8f",
+        "service_status": "running",
+        "status": "online",
+        "stun_discovered": false,
+        "stun_server": "stun:127.0.0.1:9",
+        "timezone": "Asia/Kolkata",
+        "trust_state": "approved",
+        "turn_password_configured": false,
+        "version": "3.0.0"
+    }
+]

@@ -1,0 +1,8 @@
+{
+  "body": "# TYPE tsh_active_connections gauge\ntsh_active_connections 1\n# TYPE tsh_total_connections_total counter\ntsh_total_connections_total 26\n# TYPE tsh_commands_total counter\ntsh_commands_total{status=\"success\"} 4\ntsh_commands_total{status=\"failure\"} 0\n# TYPE tsh_command_duration_ms_avg gauge\ntsh_command_duration_ms_avg 22.5\ntsh_scheduler_queue_depth 0\n",
+  "captured_at": "2026-05-27T07:45:31Z",
+  "method": "GET",
+  "path": "/metrics",
+  "raw": "# TYPE tsh_active_connections gauge\ntsh_active_connections 1\n# TYPE tsh_total_connections_total counter\ntsh_total_connections_total 26\n# TYPE tsh_commands_total counter\ntsh_commands_total{status=\"success\"} 4\ntsh_commands_total{status=\"failure\"} 0\n# TYPE tsh_command_duration_ms_avg gauge\ntsh_command_duration_ms_avg 22.5\ntsh_scheduler_queue_depth 0\n",
+  "status": 200
+}

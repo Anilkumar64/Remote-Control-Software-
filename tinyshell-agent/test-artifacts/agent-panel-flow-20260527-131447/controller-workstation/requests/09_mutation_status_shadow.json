@@ -1,0 +1,16 @@
+{
+  "body": {
+    "action": "increase_workers",
+    "current_mutation_id": "agent-panel-mut-1",
+    "elapsed_seconds": 0,
+    "perf_delta_pct": 0,
+    "rule_id": "rule_001",
+    "state": "shadow_running",
+    "window_seconds": 10
+  },
+  "captured_at": "2026-05-27T07:45:25Z",
+  "method": "GET",
+  "path": "/control/mutation/status",
+  "raw": "{\"state\":\"shadow_running\",\"current_mutation_id\":\"agent-panel-mut-1\",\"rule_id\":\"rule_001\",\"action\":\"increase_workers\",\"elapsed_seconds\":0,\"window_seconds\":10,\"perf_delta_pct\":0}",
+  "status": 200
+}

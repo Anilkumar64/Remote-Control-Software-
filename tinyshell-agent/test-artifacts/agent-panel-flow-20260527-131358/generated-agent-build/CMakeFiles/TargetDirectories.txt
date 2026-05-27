@@ -1,0 +1,9 @@
+/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/generated-agent-build/CMakeFiles/tsh_security.dir
+/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/generated-agent-build/CMakeFiles/tsh_infrastructure.dir
+/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/generated-agent-build/CMakeFiles/tsh_agent_runtime.dir
+/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/generated-agent-build/CMakeFiles/tsh_agent.dir
+/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/generated-agent-build/CMakeFiles/tsh_controller_api.dir
+/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/generated-agent-build/CMakeFiles/tsh_agent_panel.dir
+/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/generated-agent-build/CMakeFiles/edit_cache.dir
+/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/generated-agent-build/CMakeFiles/rebuild_cache.dir
+/home/anilreddy/Desktop/Remote Software/tinyshell-agent/test-artifacts/agent-panel-flow-20260527-131358/generated-agent-build/CMakeFiles/tsh_agent_panel_autogen.dir
